@@ -1,0 +1,34 @@
+﻿<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="透過暮光咖啡聯絡表單傳送你的咖啡提問或合作想法。">
+  <title>聯絡我們｜暮光咖啡 Twilight Coffee</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header"><div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="暮光咖啡首頁"><span class="brand-mark" aria-hidden="true">☕</span><span><strong>暮光咖啡</strong><small>TWILIGHT COFFEE</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="menu-icon" aria-hidden="true">☰</span><span class="sr-only">開啟導覽選單</span></button>
+    <nav id="primary-nav" class="primary-nav" aria-label="主要導覽"><a href="index.html">首頁</a><a href="about.html">品牌故事</a><a href="contact.html" aria-current="page">聯絡我們</a></nav>
+  </div></header>
+  <main id="main">
+    <section class="page-hero contact-hero"><div class="container page-hero-inner"><p class="eyebrow">SAY HELLO</p><h1>有咖啡問題，<br><em>歡迎寫信告訴我們。</em></h1><p>不論是風味、沖煮，或是合作提案，都可以透過下方表單留下訊息。</p><span class="page-index">02 / CONTACT</span></div></section>
+    <section class="section contact-section"><div class="container contact-layout"><div class="contact-aside"><p class="eyebrow">GET IN TOUCH</p><h2>把你的想法<br>寄到暮光。</h2><p>填寫表單並按下送出，郵件程式會開啟一封預先整理好的訊息。你可以在寄出前再次確認內容與收件者。</p><div class="contact-note"><span class="contact-note-icon" aria-hidden="true">✳</span><p>目前尚未提供公開的電子郵件、電話或地址。此表單以你的裝置開啟郵件程式，不會直接傳送資料至網站。</p></div></div>
+      <form class="contact-form" id="contact-form">
+        <div class="form-row"><label for="name">稱呼 <span>選填</span></label><input id="name" name="name" type="text" autocomplete="name" placeholder="你希望我們怎麼稱呼你？"></div>
+        <div class="form-row"><label for="email">回覆信箱 <span>選填</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com"></div>
+        <div class="form-row"><label for="topic">訊息主題</label><select id="topic" name="topic"><option>咖啡風味與選豆</option><option>手沖與沖煮</option><option>合作提案</option><option>其他</option></select></div>
+        <div class="form-row"><label for="message">訊息內容</label><textarea id="message" name="message" rows="5" required placeholder="請寫下想詢問的內容"></textarea></div>
+        <p class="form-hint">按下按鈕後，訊息會交由你裝置上的郵件程式處理；請確認收件者後再寄出。</p>
+        <button class="button button-green" type="submit">以郵件程式開啟訊息 <span aria-hidden="true">→</span></button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-main"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">☕</span><span><strong>暮光咖啡</strong><small>TWILIGHT COFFEE</small></span></a><p class="footer-note">以一杯咖啡的時間，認識風味，也照顧自己的日常。</p><nav class="footer-nav" aria-label="頁尾導覽"><a href="index.html">首頁</a><a href="about.html">品牌故事</a><a href="contact.html" aria-current="page">聯絡我們</a></nav></div><div class="container footer-bottom"><span>© 2026 Twilight Coffee</span><span>靜下來，喝一杯。</span></div></footer>
+</body>
+</html>
